@@ -1,0 +1,41 @@
+name: Core experimental benchmark
+on:
+  push:
+    branches: [experiment/core-06]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: core-experiment-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  core:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - name: Install Core dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-spa
+          python -m pip install --no-cache-dir -r requirements.txt psutil==7.2.2
+      - name: Core unit and geometry regression tests
+        run: python -m unittest test_engine test_v03 test_core05 test_core06 -v
+      - name: Core smoke then full development corpus
+        run: python cloud_run.py core --full
+      - name: Preserve Core reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: core-06-experimental
+          path: |
+            cloud-output/
+            resultados/
+          if-no-files-found: warn
+          retention-days: 7
