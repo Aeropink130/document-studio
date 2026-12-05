@@ -62,13 +62,15 @@ def infer(words):
         if not any(c[0]<a[1] and a[0]<c[1] for a in accepted):accepted.append(c)
     return [{'rows':c[2],'evidence':c[3],'method':'aligned_words','review_required':True,'flags':['short_table_candidate'] if len(c[2])==2 else []} for c in sorted(accepted,key=lambda c:c[0])]
 
-def ocr_words(page,lang):
+def ocr_words(page,lang,rotation=0):
     import cv2,numpy as np,pytesseract
     from PIL import Image
     width,height=page.get_size();scale=min(3.,4000/max(width,height),(12_000_000/(width*height))**.5)
     bitmap=page.render(scale=scale)
     try:gray=np.array(bitmap.to_pil().convert('L'))
     finally:bitmap.close()
+    if rotation:
+        gray=np.ascontiguousarray(np.rot90(gray,rotation//90))
     inv=cv2.threshold(gray,0,255,cv2.THRESH_BINARY_INV+cv2.THRESH_OTSU)[1]
     k=max(50,int(scale*35))
     horizontal=cv2.morphologyEx(inv,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_RECT,(k,1)))
@@ -81,6 +83,40 @@ def ocr_words(page,lang):
         x,y,w,h=(float(d[k][i])/scale for k in ('left','top','width','height'))
         words.append(Word(t,x,y,x+w,y+h,float(d['conf'][i])))
     return words
+
+def restore_rotation(tables,rotation,width,height):
+    """Map normalized table evidence back to original page coordinates."""
+    for table in tables:
+        for row in table['evidence']:
+            for cell in row:
+                if cell is None:continue
+                x,y,r,b=cell['bbox']
+                cell['bbox']=([width-b,x,width-y,r] if rotation==90 else [y,height-r,b,height-x])
+        table.setdefault('flags',[]).append(f'orientation_corrected_{rotation}')
+    return tables
+
+def scan_tables(page,lang):
+    words=ocr_words(page,lang)
+    found=infer(words)
+    # Tiny low-confidence tokens can indicate sideways text.
+    if words and median(w.confidence for w in words)<80 and sum(len(w.text)<=2 for w in words)/len(words)>.65:
+        alternatives=[]
+        for angle in (90,270):
+            candidate=ocr_words(page,lang,angle)
+            tables=infer(candidate)
+            if candidate and tables:
+                conf=median(w.confidence for w in candidate)
+                if conf>=median(w.confidence for w in words)+12 and sum(len(w.text)>2 for w in candidate)>=5:
+                    alternatives.append((conf,angle,tables))
+        if alternatives:
+            _,angle,found=max(alternatives,key=lambda item:item[0])
+            found=restore_rotation(found,angle,*page.get_size())
+    for table in found:table['method']='ocr_aligned_words'
+    return found
+
+def has_large_image(page):
+    return any(max(0,min(page.width,i['x1'])-max(0,i['x0']))*max(0,min(page.height,i['bottom'])-max(0,i['top']))>=page.width*page.height*.5 for i in page.images)
+
 
 def extract(path,lang='eng+spa',max_pages=20):
     import pdfplumber,pypdfium2 as pdfium
@@ -99,14 +135,20 @@ def extract(path,lang='eng+spa',max_pages=20):
                     found.append({'rows':[[v if v is not None else '' for v in r] for r in rows], 'evidence':[[{'bbox':list(b),'ocr_min_word_confidence':None} if b else None for b in row.cells] for row in tab.rows], 'method':'pdf_grid','review_required':True})
                 remaining=[w for w in raw if not any(b[0]<=((w['x0']+w['x1'])/2)<=b[2] and b[1]<=((w['top']+w['bottom'])/2)<=b[3] for b in accepted_boxes)]
                 found.extend(infer([Word(w['text'],w['x0'],w['top'],w['x1'],w['bottom']) for w in remaining]))
-            else:
+                # Preserve digital text when page rotation leaves vertical word geometry.
+                if not found and p.rotation==90 and all(w.get('direction')=='ttb' for w in raw):
+                    normalized=[Word(w['text'],w['top'],p.width-w['x1'],w['bottom'],p.width-w['x0']) for w in raw]
+                    found=restore_rotation(infer(normalized),90,p.width,p.height)
+            else:found=[]
+            if not raw or (not found and has_large_image(p)):
                 pdf=pdfium.PdfDocument(str(path))
                 try:
                     page=pdf[idx]
-                    try:found=infer(ocr_words(page,lang))
+                    try:found=scan_tables(page,lang)
                     finally:page.close()
                 finally:pdf.close()
-                for t in found:t['method']='ocr_aligned_words'
+                if raw:
+                    for t in found:t.setdefault('flags',[]).append('mixed_layer_ocr_fallback')
             if not found:warnings.append(f'Page {idx+1}: no supported table detected; review original.')
             def position(t):
                 boxes=[c['bbox'] for row in t['evidence'] for c in row if c is not None]

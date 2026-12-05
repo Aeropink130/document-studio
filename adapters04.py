@@ -110,10 +110,10 @@ def initialize(name,threads):
         pytesseract.pytesseract.tesseract_cmd=path
         langs=pytesseract.get_languages(config='')
         if not {'eng','spa'}<=set(langs):raise RuntimeError('Tesseract requiere eng y spa')
-        return lambda file:[t['rows'] for t in extract(file,lang='eng+spa')['tables']],{'tesseract':str(pytesseract.get_tesseract_version()),'languages':['eng','spa']}
+        return lambda file:[t['rows'] for t in extract(file,lang='eng+spa')['tables']],{'tesseract':str(pytesseract.get_tesseract_version()),'languages':['eng','spa'],'core_revision':'0.5-experimental-1'}
     if name=='paddle':
         from paddleocr import PPStructureV3
-        opts=dict(device='cpu',cpu_threads=threads,use_doc_orientation_classify=False,use_doc_unwarping=False,use_textline_orientation=True,use_table_recognition=True,use_seal_recognition=False,use_formula_recognition=False,text_recognition_model_name='latin_PP-OCRv5_mobile_rec')
+        opts=dict(device='cpu',cpu_threads=threads,use_doc_orientation_classify=False,use_doc_unwarping=False,use_textline_orientation=False,use_table_recognition=True,use_seal_recognition=False,use_formula_recognition=False,text_recognition_model_name='latin_PP-OCRv5_mobile_rec')
         pipeline=PPStructureV3(**opts)
         def predict(file):
             tables=[];pages=0
