@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "wide5_digital",
+      "file": "challenges/wide5_digital.pdf",
+      "medium": "digital",
+      "layout": "wide5",
+      "tables": [
+        [
+          [
+            "SKU",
+            "Nombre",
+            "Unidad",
+            "Cantidad",
+            "Total"
+          ],
+          [
+            "0009",
+            "Papel blanco",
+            "Caja",
+            "2",
+            "20,00"
+          ],
+          [
+            "0010",
+            "Carpeta azul",
+            "Pieza",
+            "6",
+            "-12,50"
+          ],
+          [
+            "0011",
+            "Tinta negra",
+            "Pieza",
+            "1",
+            "105,30"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "wide5_scan",
+      "file": "challenges/wide5_scan.pdf",
+      "medium": "scan",
+      "layout": "wide5",
+      "tables": [
+        [
+          [
+            "SKU",
+            "Nombre",
+            "Unidad",
+            "Cantidad",
+            "Total"
+          ],
+          [
+            "0009",
+            "Papel blanco",
+            "Caja",
+            "2",
+            "20,00"
+          ],
+          [
+            "0010",
+            "Carpeta azul",
+            "Pieza",
+            "6",
+            "-12,50"
+          ],
+          [
+            "0011",
+            "Tinta negra",
+            "Pieza",
+            "1",
+            "105,30"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "narrow2_digital",
+      "file": "challenges/narrow2_digital.pdf",
+      "medium": "digital",
+      "layout": "narrow2",
+      "tables": [
+        [
+          [
+            "Code",
+            "Value"
+          ],
+          [
+            "0004",
+            "19.50"
+          ],
+          [
+            "0005",
+            "-200.00"
+          ],
+          [
+            "0006",
+            "0.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "narrow2_scan",
+      "file": "challenges/narrow2_scan.pdf",
+      "medium": "scan",
+      "layout": "narrow2",
+      "tables": [
+        [
+          [
+            "Code",
+            "Value"
+          ],
+          [
+            "0004",
+            "19.50"
+          ],
+          [
+            "0005",
+            "-200.00"
+          ],
+          [
+            "0006",
+            "0.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "right3_digital",
+      "file": "challenges/right3_digital.pdf",
+      "medium": "digital",
+      "layout": "right3",
+      "tables": [
+        [
+          [
+            "Ref",
+            "Count",
+            "Net"
+          ],
+          [
+            "001",
+            "5",
+            "12.10"
+          ],
+          [
+            "002",
+            "100",
+            "-999.00"
+          ],
+          [
+            "003",
+            "20",
+            "0.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "right3_scan",
+      "file": "challenges/right3_scan.pdf",
+      "medium": "scan",
+      "layout": "right3",
+      "tables": [
+        [
+          [
+            "Ref",
+            "Count",
+            "Net"
+          ],
+          [
+            "001",
+            "5",
+            "12.10"
+          ],
+          [
+            "002",
+            "100",
+            "-999.00"
+          ],
+          [
+            "003",
+            "20",
+            "0.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "short2_digital",
+      "file": "challenges/short2_digital.pdf",
+      "medium": "digital",
+      "layout": "short2",
+      "tables": [
+        [
+          [
+            "ID",
+            "Amount"
+          ],
+          [
+            "003",
+            "1.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "prose_digital",
+      "file": "challenges/prose_digital.pdf",
+      "medium": "digital",
+      "layout": "prose",
+      "tables": []
+    }
+  ]
+}

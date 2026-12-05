@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.cache*/
+resultados/
+cloud-output/
+collected/
+normalized/
+comparison/
+*.log
+.env
+.env.*
+*.pem
+*.key

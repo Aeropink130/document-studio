@@ -1,0 +1,1097 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "01_invoice_es_grid_digital",
+      "file": "fixtures/01_invoice_es_grid_digital.pdf",
+      "kind": "invoice",
+      "lang": "es",
+      "layout": "grid",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "01001",
+            "Servicio",
+            "1",
+            "17,35"
+          ],
+          [
+            "01002",
+            "Material",
+            "2",
+            "20,60"
+          ],
+          [
+            "01003",
+            "Revisión",
+            "3",
+            "-23,85"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "01_invoice_es_grid_scan",
+      "file": "fixtures/01_invoice_es_grid_scan.pdf",
+      "kind": "invoice",
+      "lang": "es",
+      "layout": "grid",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "01001",
+            "Servicio",
+            "1",
+            "17,35"
+          ],
+          [
+            "01002",
+            "Material",
+            "2",
+            "20,60"
+          ],
+          [
+            "01003",
+            "Revisión",
+            "3",
+            "-23,85"
+          ]
+        ]
+      ],
+      "dpi": 150
+    },
+    {
+      "id": "02_statement_en_grid_digital",
+      "file": "fixtures/02_statement_en_grid_digital.pdf",
+      "kind": "statement",
+      "lang": "en",
+      "layout": "grid",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "02001",
+            "Service",
+            "1",
+            "34.70"
+          ],
+          [
+            "02002",
+            "Materials",
+            "2",
+            "37.95"
+          ],
+          [
+            "02003",
+            "Review",
+            "3",
+            "-41.20"
+          ],
+          [
+            "02004",
+            "Shipping",
+            "4",
+            "44.45"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "02_statement_en_grid_scan",
+      "file": "fixtures/02_statement_en_grid_scan.pdf",
+      "kind": "statement",
+      "lang": "en",
+      "layout": "grid",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "02001",
+            "Service",
+            "1",
+            "34.70"
+          ],
+          [
+            "02002",
+            "Materials",
+            "2",
+            "37.95"
+          ],
+          [
+            "02003",
+            "Review",
+            "3",
+            "-41.20"
+          ],
+          [
+            "02004",
+            "Shipping",
+            "4",
+            "44.45"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "03_inventory_es_grid_digital",
+      "file": "fixtures/03_inventory_es_grid_digital.pdf",
+      "kind": "inventory",
+      "lang": "es",
+      "layout": "grid",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "03001",
+            "Servicio",
+            "1",
+            "52,05"
+          ],
+          [
+            "03002",
+            "Material",
+            "2",
+            "55,30"
+          ],
+          [
+            "03003",
+            "Revisión",
+            "3",
+            "-58,55"
+          ],
+          [
+            "03004",
+            "Envío",
+            "4",
+            "61,80"
+          ],
+          [
+            "03005",
+            "Licencia",
+            "5",
+            "65,05"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "03_inventory_es_grid_scan",
+      "file": "fixtures/03_inventory_es_grid_scan.pdf",
+      "kind": "inventory",
+      "lang": "es",
+      "layout": "grid",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "03001",
+            "Servicio",
+            "1",
+            "52,05"
+          ],
+          [
+            "03002",
+            "Material",
+            "2",
+            "55,30"
+          ],
+          [
+            "03003",
+            "Revisión",
+            "3",
+            "-58,55"
+          ],
+          [
+            "03004",
+            "Envío",
+            "4",
+            "61,80"
+          ],
+          [
+            "03005",
+            "Licencia",
+            "5",
+            "65,05"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "04_invoice_en_grid_digital",
+      "file": "fixtures/04_invoice_en_grid_digital.pdf",
+      "kind": "invoice",
+      "lang": "en",
+      "layout": "grid",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "04001",
+            "Service",
+            "1",
+            "69.40"
+          ],
+          [
+            "04002",
+            "",
+            "2",
+            "72.65"
+          ],
+          [
+            "04003",
+            "Review",
+            "3",
+            "-75.90"
+          ],
+          [
+            "04004",
+            "Shipping",
+            "4",
+            "79.15"
+          ],
+          [
+            "04005",
+            "License",
+            "5",
+            "82.40"
+          ],
+          [
+            "04006",
+            "Support",
+            "6",
+            "85.65"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "04_invoice_en_grid_scan",
+      "file": "fixtures/04_invoice_en_grid_scan.pdf",
+      "kind": "invoice",
+      "lang": "en",
+      "layout": "grid",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "04001",
+            "Service",
+            "1",
+            "69.40"
+          ],
+          [
+            "04002",
+            "",
+            "2",
+            "72.65"
+          ],
+          [
+            "04003",
+            "Review",
+            "3",
+            "-75.90"
+          ],
+          [
+            "04004",
+            "Shipping",
+            "4",
+            "79.15"
+          ],
+          [
+            "04005",
+            "License",
+            "5",
+            "82.40"
+          ],
+          [
+            "04006",
+            "Support",
+            "6",
+            "85.65"
+          ]
+        ]
+      ],
+      "dpi": 150
+    },
+    {
+      "id": "05_statement_es_borderless_digital",
+      "file": "fixtures/05_statement_es_borderless_digital.pdf",
+      "kind": "statement",
+      "lang": "es",
+      "layout": "borderless",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "05001",
+            "Servicio",
+            "1",
+            "86,75"
+          ],
+          [
+            "05002",
+            "Material",
+            "2",
+            "90,00"
+          ],
+          [
+            "05003",
+            "Revisión",
+            "3",
+            "-93,25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "05_statement_es_borderless_scan",
+      "file": "fixtures/05_statement_es_borderless_scan.pdf",
+      "kind": "statement",
+      "lang": "es",
+      "layout": "borderless",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "05001",
+            "Servicio",
+            "1",
+            "86,75"
+          ],
+          [
+            "05002",
+            "Material",
+            "2",
+            "90,00"
+          ],
+          [
+            "05003",
+            "Revisión",
+            "3",
+            "-93,25"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "06_inventory_en_borderless_digital",
+      "file": "fixtures/06_inventory_en_borderless_digital.pdf",
+      "kind": "inventory",
+      "lang": "en",
+      "layout": "borderless",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "06001",
+            "Service",
+            "1",
+            "104.10"
+          ],
+          [
+            "06002",
+            "Materials",
+            "2",
+            "107.35"
+          ],
+          [
+            "06003",
+            "Review",
+            "3",
+            "-110.60"
+          ],
+          [
+            "06004",
+            "Shipping",
+            "4",
+            "113.85"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "06_inventory_en_borderless_scan",
+      "file": "fixtures/06_inventory_en_borderless_scan.pdf",
+      "kind": "inventory",
+      "lang": "en",
+      "layout": "borderless",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "06001",
+            "Service",
+            "1",
+            "104.10"
+          ],
+          [
+            "06002",
+            "Materials",
+            "2",
+            "107.35"
+          ],
+          [
+            "06003",
+            "Review",
+            "3",
+            "-110.60"
+          ],
+          [
+            "06004",
+            "Shipping",
+            "4",
+            "113.85"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "07_invoice_es_borderless_digital",
+      "file": "fixtures/07_invoice_es_borderless_digital.pdf",
+      "kind": "invoice",
+      "lang": "es",
+      "layout": "borderless",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "07001",
+            "Servicio",
+            "1",
+            "121,45"
+          ],
+          [
+            "07002",
+            "Material",
+            "2",
+            "124,70"
+          ],
+          [
+            "07003",
+            "Revisión",
+            "3",
+            "-127,95"
+          ],
+          [
+            "07004",
+            "Envío",
+            "4",
+            "131,20"
+          ],
+          [
+            "07005",
+            "Licencia",
+            "5",
+            "134,45"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "07_invoice_es_borderless_scan",
+      "file": "fixtures/07_invoice_es_borderless_scan.pdf",
+      "kind": "invoice",
+      "lang": "es",
+      "layout": "borderless",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "07001",
+            "Servicio",
+            "1",
+            "121,45"
+          ],
+          [
+            "07002",
+            "Material",
+            "2",
+            "124,70"
+          ],
+          [
+            "07003",
+            "Revisión",
+            "3",
+            "-127,95"
+          ],
+          [
+            "07004",
+            "Envío",
+            "4",
+            "131,20"
+          ],
+          [
+            "07005",
+            "Licencia",
+            "5",
+            "134,45"
+          ]
+        ]
+      ],
+      "dpi": 150
+    },
+    {
+      "id": "08_statement_en_borderless_digital",
+      "file": "fixtures/08_statement_en_borderless_digital.pdf",
+      "kind": "statement",
+      "lang": "en",
+      "layout": "borderless",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "08001",
+            "Service",
+            "1",
+            "138.80"
+          ],
+          [
+            "08002",
+            "",
+            "2",
+            "142.05"
+          ],
+          [
+            "08003",
+            "Review",
+            "3",
+            "-145.30"
+          ],
+          [
+            "08004",
+            "Shipping",
+            "4",
+            "148.55"
+          ],
+          [
+            "08005",
+            "License",
+            "5",
+            "151.80"
+          ],
+          [
+            "08006",
+            "Support",
+            "6",
+            "155.05"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "08_statement_en_borderless_scan",
+      "file": "fixtures/08_statement_en_borderless_scan.pdf",
+      "kind": "statement",
+      "lang": "en",
+      "layout": "borderless",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "08001",
+            "Service",
+            "1",
+            "138.80"
+          ],
+          [
+            "08002",
+            "",
+            "2",
+            "142.05"
+          ],
+          [
+            "08003",
+            "Review",
+            "3",
+            "-145.30"
+          ],
+          [
+            "08004",
+            "Shipping",
+            "4",
+            "148.55"
+          ],
+          [
+            "08005",
+            "License",
+            "5",
+            "151.80"
+          ],
+          [
+            "08006",
+            "Support",
+            "6",
+            "155.05"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "09_inventory_es_horizontal_digital",
+      "file": "fixtures/09_inventory_es_horizontal_digital.pdf",
+      "kind": "inventory",
+      "lang": "es",
+      "layout": "horizontal",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "09001",
+            "Servicio",
+            "1",
+            "156,15"
+          ],
+          [
+            "09002",
+            "Material",
+            "2",
+            "159,40"
+          ],
+          [
+            "09003",
+            "Revisión",
+            "3",
+            "-162,65"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "09_inventory_es_horizontal_scan",
+      "file": "fixtures/09_inventory_es_horizontal_scan.pdf",
+      "kind": "inventory",
+      "lang": "es",
+      "layout": "horizontal",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "09001",
+            "Servicio",
+            "1",
+            "156,15"
+          ],
+          [
+            "09002",
+            "Material",
+            "2",
+            "159,40"
+          ],
+          [
+            "09003",
+            "Revisión",
+            "3",
+            "-162,65"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "10_invoice_en_horizontal_digital",
+      "file": "fixtures/10_invoice_en_horizontal_digital.pdf",
+      "kind": "invoice",
+      "lang": "en",
+      "layout": "horizontal",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "10001",
+            "Service",
+            "1",
+            "173.50"
+          ],
+          [
+            "10002",
+            "Materials",
+            "2",
+            "176.75"
+          ],
+          [
+            "10003",
+            "Review",
+            "3",
+            "-180.00"
+          ],
+          [
+            "10004",
+            "Shipping",
+            "4",
+            "183.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "10_invoice_en_horizontal_scan",
+      "file": "fixtures/10_invoice_en_horizontal_scan.pdf",
+      "kind": "invoice",
+      "lang": "en",
+      "layout": "horizontal",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "10001",
+            "Service",
+            "1",
+            "173.50"
+          ],
+          [
+            "10002",
+            "Materials",
+            "2",
+            "176.75"
+          ],
+          [
+            "10003",
+            "Review",
+            "3",
+            "-180.00"
+          ],
+          [
+            "10004",
+            "Shipping",
+            "4",
+            "183.25"
+          ]
+        ]
+      ],
+      "dpi": 150
+    },
+    {
+      "id": "11_statement_es_horizontal_digital",
+      "file": "fixtures/11_statement_es_horizontal_digital.pdf",
+      "kind": "statement",
+      "lang": "es",
+      "layout": "horizontal",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "11001",
+            "Servicio",
+            "1",
+            "190,85"
+          ],
+          [
+            "11002",
+            "Material",
+            "2",
+            "194,10"
+          ],
+          [
+            "11003",
+            "Revisión",
+            "3",
+            "-197,35"
+          ],
+          [
+            "11004",
+            "Envío",
+            "4",
+            "200,60"
+          ],
+          [
+            "11005",
+            "Licencia",
+            "5",
+            "203,85"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "11_statement_es_horizontal_scan",
+      "file": "fixtures/11_statement_es_horizontal_scan.pdf",
+      "kind": "statement",
+      "lang": "es",
+      "layout": "horizontal",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Código",
+            "Concepto",
+            "Cantidad",
+            "Importe"
+          ],
+          [
+            "11001",
+            "Servicio",
+            "1",
+            "190,85"
+          ],
+          [
+            "11002",
+            "Material",
+            "2",
+            "194,10"
+          ],
+          [
+            "11003",
+            "Revisión",
+            "3",
+            "-197,35"
+          ],
+          [
+            "11004",
+            "Envío",
+            "4",
+            "200,60"
+          ],
+          [
+            "11005",
+            "Licencia",
+            "5",
+            "203,85"
+          ]
+        ]
+      ],
+      "dpi": 200
+    },
+    {
+      "id": "12_inventory_en_horizontal_digital",
+      "file": "fixtures/12_inventory_en_horizontal_digital.pdf",
+      "kind": "inventory",
+      "lang": "en",
+      "layout": "horizontal",
+      "medium": "digital",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "12001",
+            "Service",
+            "1",
+            "208.20"
+          ],
+          [
+            "12002",
+            "",
+            "2",
+            "211.45"
+          ],
+          [
+            "12003",
+            "Review",
+            "3",
+            "-214.70"
+          ],
+          [
+            "12004",
+            "Shipping",
+            "4",
+            "217.95"
+          ],
+          [
+            "12005",
+            "License",
+            "5",
+            "221.20"
+          ],
+          [
+            "12006",
+            "Support",
+            "6",
+            "224.45"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "12_inventory_en_horizontal_scan",
+      "file": "fixtures/12_inventory_en_horizontal_scan.pdf",
+      "kind": "inventory",
+      "lang": "en",
+      "layout": "horizontal",
+      "medium": "scan",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Quantity",
+            "Amount"
+          ],
+          [
+            "12001",
+            "Service",
+            "1",
+            "208.20"
+          ],
+          [
+            "12002",
+            "",
+            "2",
+            "211.45"
+          ],
+          [
+            "12003",
+            "Review",
+            "3",
+            "-214.70"
+          ],
+          [
+            "12004",
+            "Shipping",
+            "4",
+            "217.95"
+          ],
+          [
+            "12005",
+            "License",
+            "5",
+            "221.20"
+          ],
+          [
+            "12006",
+            "Support",
+            "6",
+            "224.45"
+          ]
+        ]
+      ],
+      "dpi": 200
+    }
+  ]
+}

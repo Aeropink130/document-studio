@@ -1,0 +1,2371 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "01_right_digital",
+      "file": "extended/01_right_digital.pdf",
+      "medium": "digital",
+      "layout": "right",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "01001",
+            "Papel reciclado",
+            "3.25"
+          ],
+          [
+            "01002",
+            "Revisión",
+            "-6.50"
+          ],
+          [
+            "01003",
+            "Revisión",
+            "9.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "01_right_scan",
+      "file": "extended/01_right_scan.pdf",
+      "medium": "scan",
+      "layout": "right",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "01001",
+            "Papel reciclado",
+            "3.25"
+          ],
+          [
+            "01002",
+            "Revisión",
+            "-6.50"
+          ],
+          [
+            "01003",
+            "Revisión",
+            "9.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "02_short_digital",
+      "file": "extended/02_short_digital.pdf",
+      "medium": "digital",
+      "layout": "short",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "02001",
+            "Office supplies",
+            "22.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "02_short_scan",
+      "file": "extended/02_short_scan.pdf",
+      "medium": "scan",
+      "layout": "short",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "02001",
+            "Office supplies",
+            "22.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "03_multi_digital",
+      "file": "extended/03_multi_digital.pdf",
+      "medium": "digital",
+      "layout": "multi",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "03001",
+            "Papel reciclado",
+            "41.25"
+          ],
+          [
+            "03002",
+            "Revisión",
+            "-44.50"
+          ],
+          [
+            "03003",
+            "Revisión",
+            "47.75"
+          ],
+          [
+            "03004",
+            "Revisión",
+            "-51.00"
+          ],
+          [
+            "03005",
+            "Revisión",
+            "54.25"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "03_multi_scan",
+      "file": "extended/03_multi_scan.pdf",
+      "medium": "scan",
+      "layout": "multi",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "03001",
+            "Papel reciclado",
+            "41.25"
+          ],
+          [
+            "03002",
+            "Revisión",
+            "-44.50"
+          ],
+          [
+            "03003",
+            "Revisión",
+            "47.75"
+          ],
+          [
+            "03004",
+            "Revisión",
+            "-51.00"
+          ],
+          [
+            "03005",
+            "Revisión",
+            "54.25"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "04_multipage_digital",
+      "file": "extended/04_multipage_digital.pdf",
+      "medium": "digital",
+      "layout": "multipage",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "04001",
+            "Office supplies",
+            "60.25"
+          ],
+          [
+            "04002",
+            "Service",
+            "-63.50"
+          ],
+          [
+            "04003",
+            "Service",
+            "66.75"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "04_multipage_scan",
+      "file": "extended/04_multipage_scan.pdf",
+      "medium": "scan",
+      "layout": "multipage",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "04001",
+            "Office supplies",
+            "60.25"
+          ],
+          [
+            "04002",
+            "Service",
+            "-63.50"
+          ],
+          [
+            "04003",
+            "Service",
+            "66.75"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "05_mixed_digital",
+      "file": "extended/05_mixed_digital.pdf",
+      "medium": "digital",
+      "layout": "mixed",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "05001",
+            "Papel reciclado",
+            "79.25"
+          ],
+          [
+            "05002",
+            "Revisión",
+            "-82.50"
+          ],
+          [
+            "05003",
+            "Revisión",
+            "85.75"
+          ],
+          [
+            "05004",
+            "Revisión",
+            "-89.00"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "05_mixed_scan",
+      "file": "extended/05_mixed_scan.pdf",
+      "medium": "scan",
+      "layout": "mixed",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "05001",
+            "Papel reciclado",
+            "79.25"
+          ],
+          [
+            "05002",
+            "Revisión",
+            "-82.50"
+          ],
+          [
+            "05003",
+            "Revisión",
+            "85.75"
+          ],
+          [
+            "05004",
+            "Revisión",
+            "-89.00"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "06_wrap_digital",
+      "file": "extended/06_wrap_digital.pdf",
+      "medium": "digital",
+      "layout": "wrap",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "06001",
+            "Office supplies",
+            "98.25"
+          ],
+          [
+            "06002",
+            "Service",
+            "-101.50"
+          ],
+          [
+            "06003",
+            "Service",
+            "104.75"
+          ],
+          [
+            "06004",
+            "Service",
+            "-108.00"
+          ],
+          [
+            "06005",
+            "Service",
+            "111.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "06_wrap_scan",
+      "file": "extended/06_wrap_scan.pdf",
+      "medium": "scan",
+      "layout": "wrap",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "06001",
+            "Office supplies",
+            "98.25"
+          ],
+          [
+            "06002",
+            "Service",
+            "-101.50"
+          ],
+          [
+            "06003",
+            "Service",
+            "104.75"
+          ],
+          [
+            "06004",
+            "Service",
+            "-108.00"
+          ],
+          [
+            "06005",
+            "Service",
+            "111.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "07_dense_digital",
+      "file": "extended/07_dense_digital.pdf",
+      "medium": "digital",
+      "layout": "dense",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "07001",
+            "Papel reciclado",
+            "117.25"
+          ],
+          [
+            "07002",
+            "Revisión",
+            "-120.50"
+          ],
+          [
+            "07003",
+            "Revisión",
+            "123.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "07_dense_scan",
+      "file": "extended/07_dense_scan.pdf",
+      "medium": "scan",
+      "layout": "dense",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "07001",
+            "Papel reciclado",
+            "117.25"
+          ],
+          [
+            "07002",
+            "Revisión",
+            "-120.50"
+          ],
+          [
+            "07003",
+            "Revisión",
+            "123.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "08_prose_digital",
+      "file": "extended/08_prose_digital.pdf",
+      "medium": "digital",
+      "layout": "prose",
+      "tables": []
+    },
+    {
+      "id": "08_prose_scan",
+      "file": "extended/08_prose_scan.pdf",
+      "medium": "scan",
+      "layout": "prose",
+      "tables": []
+    },
+    {
+      "id": "09_rotated_digital",
+      "file": "extended/09_rotated_digital.pdf",
+      "medium": "digital",
+      "layout": "rotated",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "09001",
+            "Papel reciclado",
+            "155.25"
+          ],
+          [
+            "09002",
+            "Revisión",
+            "-158.50"
+          ],
+          [
+            "09003",
+            "Revisión",
+            "161.75"
+          ],
+          [
+            "09004",
+            "Revisión",
+            "-165.00"
+          ],
+          [
+            "09005",
+            "Revisión",
+            "168.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "09_rotated_scan",
+      "file": "extended/09_rotated_scan.pdf",
+      "medium": "scan",
+      "layout": "rotated",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "09001",
+            "Papel reciclado",
+            "155.25"
+          ],
+          [
+            "09002",
+            "Revisión",
+            "-158.50"
+          ],
+          [
+            "09003",
+            "Revisión",
+            "161.75"
+          ],
+          [
+            "09004",
+            "Revisión",
+            "-165.00"
+          ],
+          [
+            "09005",
+            "Revisión",
+            "168.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "10_blur_digital",
+      "file": "extended/10_blur_digital.pdf",
+      "medium": "digital",
+      "layout": "blur",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "10001",
+            "Office supplies",
+            "174.25"
+          ],
+          [
+            "10002",
+            "Service",
+            "-177.50"
+          ],
+          [
+            "10003",
+            "Service",
+            "180.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "10_blur_scan",
+      "file": "extended/10_blur_scan.pdf",
+      "medium": "scan",
+      "layout": "blur",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "10001",
+            "Office supplies",
+            "174.25"
+          ],
+          [
+            "10002",
+            "Service",
+            "-177.50"
+          ],
+          [
+            "10003",
+            "Service",
+            "180.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "11_merged_digital",
+      "file": "extended/11_merged_digital.pdf",
+      "medium": "digital",
+      "layout": "merged",
+      "tables": [
+        [
+          [
+            "Code and description",
+            "",
+            "Total"
+          ],
+          [
+            "11001",
+            "Papel reciclado",
+            "193.25"
+          ],
+          [
+            "11002",
+            "Revisión",
+            "-196.50"
+          ],
+          [
+            "11003",
+            "Revisión",
+            "199.75"
+          ],
+          [
+            "11004",
+            "Revisión",
+            "-203.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "11_merged_scan",
+      "file": "extended/11_merged_scan.pdf",
+      "medium": "scan",
+      "layout": "merged",
+      "tables": [
+        [
+          [
+            "Code and description",
+            "",
+            "Total"
+          ],
+          [
+            "11001",
+            "Papel reciclado",
+            "193.25"
+          ],
+          [
+            "11002",
+            "Revisión",
+            "-196.50"
+          ],
+          [
+            "11003",
+            "Revisión",
+            "199.75"
+          ],
+          [
+            "11004",
+            "Revisión",
+            "-203.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "12_sparse_digital",
+      "file": "extended/12_sparse_digital.pdf",
+      "medium": "digital",
+      "layout": "sparse",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "12001",
+            "Office supplies",
+            "212.25"
+          ],
+          [
+            "12002",
+            "",
+            "-215.50"
+          ],
+          [
+            "12003",
+            "Service",
+            "218.75"
+          ],
+          [
+            "12004",
+            "Service",
+            "-222.00"
+          ],
+          [
+            "12005",
+            "Service",
+            "225.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "12_sparse_scan",
+      "file": "extended/12_sparse_scan.pdf",
+      "medium": "scan",
+      "layout": "sparse",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "12001",
+            "Office supplies",
+            "212.25"
+          ],
+          [
+            "12002",
+            "",
+            "-215.50"
+          ],
+          [
+            "12003",
+            "Service",
+            "218.75"
+          ],
+          [
+            "12004",
+            "Service",
+            "-222.00"
+          ],
+          [
+            "12005",
+            "Service",
+            "225.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "13_negative_digital",
+      "file": "extended/13_negative_digital.pdf",
+      "medium": "digital",
+      "layout": "negative",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "13001",
+            "Papel reciclado",
+            "-1.234,50"
+          ],
+          [
+            "13002",
+            "Revisión",
+            "-234.50"
+          ],
+          [
+            "13003",
+            "Revisión",
+            "237.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "13_negative_scan",
+      "file": "extended/13_negative_scan.pdf",
+      "medium": "scan",
+      "layout": "negative",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "13001",
+            "Papel reciclado",
+            "-1.234,50"
+          ],
+          [
+            "13002",
+            "Revisión",
+            "-234.50"
+          ],
+          [
+            "13003",
+            "Revisión",
+            "237.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "14_grid_digital",
+      "file": "extended/14_grid_digital.pdf",
+      "medium": "digital",
+      "layout": "grid",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "14001",
+            "Office supplies",
+            "250.25"
+          ],
+          [
+            "14002",
+            "Service",
+            "-253.50"
+          ],
+          [
+            "14003",
+            "Service",
+            "256.75"
+          ],
+          [
+            "14004",
+            "Service",
+            "-260.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "14_grid_scan",
+      "file": "extended/14_grid_scan.pdf",
+      "medium": "scan",
+      "layout": "grid",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "14001",
+            "Office supplies",
+            "250.25"
+          ],
+          [
+            "14002",
+            "Service",
+            "-253.50"
+          ],
+          [
+            "14003",
+            "Service",
+            "256.75"
+          ],
+          [
+            "14004",
+            "Service",
+            "-260.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "15_borderless_digital",
+      "file": "extended/15_borderless_digital.pdf",
+      "medium": "digital",
+      "layout": "borderless",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "15001",
+            "Papel reciclado",
+            "269.25"
+          ],
+          [
+            "15002",
+            "Revisión",
+            "-272.50"
+          ],
+          [
+            "15003",
+            "Revisión",
+            "275.75"
+          ],
+          [
+            "15004",
+            "Revisión",
+            "-279.00"
+          ],
+          [
+            "15005",
+            "Revisión",
+            "282.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "15_borderless_scan",
+      "file": "extended/15_borderless_scan.pdf",
+      "medium": "scan",
+      "layout": "borderless",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "15001",
+            "Papel reciclado",
+            "269.25"
+          ],
+          [
+            "15002",
+            "Revisión",
+            "-272.50"
+          ],
+          [
+            "15003",
+            "Revisión",
+            "275.75"
+          ],
+          [
+            "15004",
+            "Revisión",
+            "-279.00"
+          ],
+          [
+            "15005",
+            "Revisión",
+            "282.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "16_narrow_digital",
+      "file": "extended/16_narrow_digital.pdf",
+      "medium": "digital",
+      "layout": "narrow",
+      "tables": [
+        [
+          [
+            "Code",
+            "Total"
+          ],
+          [
+            "16001",
+            "288.25"
+          ],
+          [
+            "16002",
+            "-291.50"
+          ],
+          [
+            "16003",
+            "294.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "16_narrow_scan",
+      "file": "extended/16_narrow_scan.pdf",
+      "medium": "scan",
+      "layout": "narrow",
+      "tables": [
+        [
+          [
+            "Code",
+            "Total"
+          ],
+          [
+            "16001",
+            "288.25"
+          ],
+          [
+            "16002",
+            "-291.50"
+          ],
+          [
+            "16003",
+            "294.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "17_mixed_layer_digital",
+      "file": "extended/17_mixed_layer_digital.pdf",
+      "medium": "digital",
+      "layout": "mixed_layer",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "17001",
+            "Papel reciclado",
+            "307.25"
+          ],
+          [
+            "17002",
+            "Revisión",
+            "-310.50"
+          ],
+          [
+            "17003",
+            "Revisión",
+            "313.75"
+          ],
+          [
+            "17004",
+            "Revisión",
+            "-317.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "17_mixed_layer_scan",
+      "file": "extended/17_mixed_layer_scan.pdf",
+      "medium": "scan",
+      "layout": "mixed_layer",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "17001",
+            "Papel reciclado",
+            "307.25"
+          ],
+          [
+            "17002",
+            "Revisión",
+            "-310.50"
+          ],
+          [
+            "17003",
+            "Revisión",
+            "313.75"
+          ],
+          [
+            "17004",
+            "Revisión",
+            "-317.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "18_right_digital",
+      "file": "extended/18_right_digital.pdf",
+      "medium": "digital",
+      "layout": "right",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "18001",
+            "Office supplies",
+            "326.25"
+          ],
+          [
+            "18002",
+            "Service",
+            "-329.50"
+          ],
+          [
+            "18003",
+            "Service",
+            "332.75"
+          ],
+          [
+            "18004",
+            "Service",
+            "-336.00"
+          ],
+          [
+            "18005",
+            "Service",
+            "339.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "18_right_scan",
+      "file": "extended/18_right_scan.pdf",
+      "medium": "scan",
+      "layout": "right",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "18001",
+            "Office supplies",
+            "326.25"
+          ],
+          [
+            "18002",
+            "Service",
+            "-329.50"
+          ],
+          [
+            "18003",
+            "Service",
+            "332.75"
+          ],
+          [
+            "18004",
+            "Service",
+            "-336.00"
+          ],
+          [
+            "18005",
+            "Service",
+            "339.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "19_short_digital",
+      "file": "extended/19_short_digital.pdf",
+      "medium": "digital",
+      "layout": "short",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "19001",
+            "Papel reciclado",
+            "345.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "19_short_scan",
+      "file": "extended/19_short_scan.pdf",
+      "medium": "scan",
+      "layout": "short",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "19001",
+            "Papel reciclado",
+            "345.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "20_multi_digital",
+      "file": "extended/20_multi_digital.pdf",
+      "medium": "digital",
+      "layout": "multi",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "20001",
+            "Office supplies",
+            "364.25"
+          ],
+          [
+            "20002",
+            "Service",
+            "-367.50"
+          ],
+          [
+            "20003",
+            "Service",
+            "370.75"
+          ],
+          [
+            "20004",
+            "Service",
+            "-374.00"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "20_multi_scan",
+      "file": "extended/20_multi_scan.pdf",
+      "medium": "scan",
+      "layout": "multi",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "20001",
+            "Office supplies",
+            "364.25"
+          ],
+          [
+            "20002",
+            "Service",
+            "-367.50"
+          ],
+          [
+            "20003",
+            "Service",
+            "370.75"
+          ],
+          [
+            "20004",
+            "Service",
+            "-374.00"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "21_multipage_digital",
+      "file": "extended/21_multipage_digital.pdf",
+      "medium": "digital",
+      "layout": "multipage",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "21001",
+            "Papel reciclado",
+            "383.25"
+          ],
+          [
+            "21002",
+            "Revisión",
+            "-386.50"
+          ],
+          [
+            "21003",
+            "Revisión",
+            "389.75"
+          ],
+          [
+            "21004",
+            "Revisión",
+            "-393.00"
+          ],
+          [
+            "21005",
+            "Revisión",
+            "396.25"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "21_multipage_scan",
+      "file": "extended/21_multipage_scan.pdf",
+      "medium": "scan",
+      "layout": "multipage",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "21001",
+            "Papel reciclado",
+            "383.25"
+          ],
+          [
+            "21002",
+            "Revisión",
+            "-386.50"
+          ],
+          [
+            "21003",
+            "Revisión",
+            "389.75"
+          ],
+          [
+            "21004",
+            "Revisión",
+            "-393.00"
+          ],
+          [
+            "21005",
+            "Revisión",
+            "396.25"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "22_mixed_digital",
+      "file": "extended/22_mixed_digital.pdf",
+      "medium": "digital",
+      "layout": "mixed",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "22001",
+            "Office supplies",
+            "402.25"
+          ],
+          [
+            "22002",
+            "Service",
+            "-405.50"
+          ],
+          [
+            "22003",
+            "Service",
+            "408.75"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "22_mixed_scan",
+      "file": "extended/22_mixed_scan.pdf",
+      "medium": "scan",
+      "layout": "mixed",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "22001",
+            "Office supplies",
+            "402.25"
+          ],
+          [
+            "22002",
+            "Service",
+            "-405.50"
+          ],
+          [
+            "22003",
+            "Service",
+            "408.75"
+          ]
+        ],
+        [
+          [
+            "ID",
+            "Quantity"
+          ],
+          [
+            "00001",
+            "12"
+          ],
+          [
+            "00002",
+            "-3"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "23_wrap_digital",
+      "file": "extended/23_wrap_digital.pdf",
+      "medium": "digital",
+      "layout": "wrap",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "23001",
+            "Papel reciclado",
+            "421.25"
+          ],
+          [
+            "23002",
+            "Revisión",
+            "-424.50"
+          ],
+          [
+            "23003",
+            "Revisión",
+            "427.75"
+          ],
+          [
+            "23004",
+            "Revisión",
+            "-431.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "23_wrap_scan",
+      "file": "extended/23_wrap_scan.pdf",
+      "medium": "scan",
+      "layout": "wrap",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "23001",
+            "Papel reciclado",
+            "421.25"
+          ],
+          [
+            "23002",
+            "Revisión",
+            "-424.50"
+          ],
+          [
+            "23003",
+            "Revisión",
+            "427.75"
+          ],
+          [
+            "23004",
+            "Revisión",
+            "-431.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "24_dense_digital",
+      "file": "extended/24_dense_digital.pdf",
+      "medium": "digital",
+      "layout": "dense",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "24001",
+            "Office supplies",
+            "440.25"
+          ],
+          [
+            "24002",
+            "Service",
+            "-443.50"
+          ],
+          [
+            "24003",
+            "Service",
+            "446.75"
+          ],
+          [
+            "24004",
+            "Service",
+            "-450.00"
+          ],
+          [
+            "24005",
+            "Service",
+            "453.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "24_dense_scan",
+      "file": "extended/24_dense_scan.pdf",
+      "medium": "scan",
+      "layout": "dense",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "24001",
+            "Office supplies",
+            "440.25"
+          ],
+          [
+            "24002",
+            "Service",
+            "-443.50"
+          ],
+          [
+            "24003",
+            "Service",
+            "446.75"
+          ],
+          [
+            "24004",
+            "Service",
+            "-450.00"
+          ],
+          [
+            "24005",
+            "Service",
+            "453.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "25_prose_digital",
+      "file": "extended/25_prose_digital.pdf",
+      "medium": "digital",
+      "layout": "prose",
+      "tables": []
+    },
+    {
+      "id": "25_prose_scan",
+      "file": "extended/25_prose_scan.pdf",
+      "medium": "scan",
+      "layout": "prose",
+      "tables": []
+    },
+    {
+      "id": "26_rotated_digital",
+      "file": "extended/26_rotated_digital.pdf",
+      "medium": "digital",
+      "layout": "rotated",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "26001",
+            "Office supplies",
+            "478.25"
+          ],
+          [
+            "26002",
+            "Service",
+            "-481.50"
+          ],
+          [
+            "26003",
+            "Service",
+            "484.75"
+          ],
+          [
+            "26004",
+            "Service",
+            "-488.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "26_rotated_scan",
+      "file": "extended/26_rotated_scan.pdf",
+      "medium": "scan",
+      "layout": "rotated",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "26001",
+            "Office supplies",
+            "478.25"
+          ],
+          [
+            "26002",
+            "Service",
+            "-481.50"
+          ],
+          [
+            "26003",
+            "Service",
+            "484.75"
+          ],
+          [
+            "26004",
+            "Service",
+            "-488.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "27_blur_digital",
+      "file": "extended/27_blur_digital.pdf",
+      "medium": "digital",
+      "layout": "blur",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "27001",
+            "Papel reciclado",
+            "497.25"
+          ],
+          [
+            "27002",
+            "Revisión",
+            "-500.50"
+          ],
+          [
+            "27003",
+            "Revisión",
+            "503.75"
+          ],
+          [
+            "27004",
+            "Revisión",
+            "-507.00"
+          ],
+          [
+            "27005",
+            "Revisión",
+            "510.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "27_blur_scan",
+      "file": "extended/27_blur_scan.pdf",
+      "medium": "scan",
+      "layout": "blur",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "27001",
+            "Papel reciclado",
+            "497.25"
+          ],
+          [
+            "27002",
+            "Revisión",
+            "-500.50"
+          ],
+          [
+            "27003",
+            "Revisión",
+            "503.75"
+          ],
+          [
+            "27004",
+            "Revisión",
+            "-507.00"
+          ],
+          [
+            "27005",
+            "Revisión",
+            "510.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "28_merged_digital",
+      "file": "extended/28_merged_digital.pdf",
+      "medium": "digital",
+      "layout": "merged",
+      "tables": [
+        [
+          [
+            "Code and description",
+            "",
+            "Total"
+          ],
+          [
+            "28001",
+            "Office supplies",
+            "516.25"
+          ],
+          [
+            "28002",
+            "Service",
+            "-519.50"
+          ],
+          [
+            "28003",
+            "Service",
+            "522.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "28_merged_scan",
+      "file": "extended/28_merged_scan.pdf",
+      "medium": "scan",
+      "layout": "merged",
+      "tables": [
+        [
+          [
+            "Code and description",
+            "",
+            "Total"
+          ],
+          [
+            "28001",
+            "Office supplies",
+            "516.25"
+          ],
+          [
+            "28002",
+            "Service",
+            "-519.50"
+          ],
+          [
+            "28003",
+            "Service",
+            "522.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "29_sparse_digital",
+      "file": "extended/29_sparse_digital.pdf",
+      "medium": "digital",
+      "layout": "sparse",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "29001",
+            "Papel reciclado",
+            "535.25"
+          ],
+          [
+            "29002",
+            "",
+            "-538.50"
+          ],
+          [
+            "29003",
+            "Revisión",
+            "541.75"
+          ],
+          [
+            "29004",
+            "Revisión",
+            "-545.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "29_sparse_scan",
+      "file": "extended/29_sparse_scan.pdf",
+      "medium": "scan",
+      "layout": "sparse",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "29001",
+            "Papel reciclado",
+            "535.25"
+          ],
+          [
+            "29002",
+            "",
+            "-538.50"
+          ],
+          [
+            "29003",
+            "Revisión",
+            "541.75"
+          ],
+          [
+            "29004",
+            "Revisión",
+            "-545.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "30_negative_digital",
+      "file": "extended/30_negative_digital.pdf",
+      "medium": "digital",
+      "layout": "negative",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "30001",
+            "Office supplies",
+            "-1,234.50"
+          ],
+          [
+            "30002",
+            "Service",
+            "-557.50"
+          ],
+          [
+            "30003",
+            "Service",
+            "560.75"
+          ],
+          [
+            "30004",
+            "Service",
+            "-564.00"
+          ],
+          [
+            "30005",
+            "Service",
+            "567.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "30_negative_scan",
+      "file": "extended/30_negative_scan.pdf",
+      "medium": "scan",
+      "layout": "negative",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "30001",
+            "Office supplies",
+            "-1,234.50"
+          ],
+          [
+            "30002",
+            "Service",
+            "-557.50"
+          ],
+          [
+            "30003",
+            "Service",
+            "560.75"
+          ],
+          [
+            "30004",
+            "Service",
+            "-564.00"
+          ],
+          [
+            "30005",
+            "Service",
+            "567.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "31_grid_digital",
+      "file": "extended/31_grid_digital.pdf",
+      "medium": "digital",
+      "layout": "grid",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "31001",
+            "Papel reciclado",
+            "573.25"
+          ],
+          [
+            "31002",
+            "Revisión",
+            "-576.50"
+          ],
+          [
+            "31003",
+            "Revisión",
+            "579.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "31_grid_scan",
+      "file": "extended/31_grid_scan.pdf",
+      "medium": "scan",
+      "layout": "grid",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Descripción",
+            "Total"
+          ],
+          [
+            "31001",
+            "Papel reciclado",
+            "573.25"
+          ],
+          [
+            "31002",
+            "Revisión",
+            "-576.50"
+          ],
+          [
+            "31003",
+            "Revisión",
+            "579.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "32_borderless_digital",
+      "file": "extended/32_borderless_digital.pdf",
+      "medium": "digital",
+      "layout": "borderless",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "32001",
+            "Office supplies",
+            "592.25"
+          ],
+          [
+            "32002",
+            "Service",
+            "-595.50"
+          ],
+          [
+            "32003",
+            "Service",
+            "598.75"
+          ],
+          [
+            "32004",
+            "Service",
+            "-602.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "32_borderless_scan",
+      "file": "extended/32_borderless_scan.pdf",
+      "medium": "scan",
+      "layout": "borderless",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "32001",
+            "Office supplies",
+            "592.25"
+          ],
+          [
+            "32002",
+            "Service",
+            "-595.50"
+          ],
+          [
+            "32003",
+            "Service",
+            "598.75"
+          ],
+          [
+            "32004",
+            "Service",
+            "-602.00"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "33_narrow_digital",
+      "file": "extended/33_narrow_digital.pdf",
+      "medium": "digital",
+      "layout": "narrow",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Total"
+          ],
+          [
+            "33001",
+            "611.25"
+          ],
+          [
+            "33002",
+            "-614.50"
+          ],
+          [
+            "33003",
+            "617.75"
+          ],
+          [
+            "33004",
+            "-621.00"
+          ],
+          [
+            "33005",
+            "624.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "33_narrow_scan",
+      "file": "extended/33_narrow_scan.pdf",
+      "medium": "scan",
+      "layout": "narrow",
+      "tables": [
+        [
+          [
+            "Clave",
+            "Total"
+          ],
+          [
+            "33001",
+            "611.25"
+          ],
+          [
+            "33002",
+            "-614.50"
+          ],
+          [
+            "33003",
+            "617.75"
+          ],
+          [
+            "33004",
+            "-621.00"
+          ],
+          [
+            "33005",
+            "624.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "34_mixed_layer_digital",
+      "file": "extended/34_mixed_layer_digital.pdf",
+      "medium": "digital",
+      "layout": "mixed_layer",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "34001",
+            "Office supplies",
+            "630.25"
+          ],
+          [
+            "34002",
+            "Service",
+            "-633.50"
+          ],
+          [
+            "34003",
+            "Service",
+            "636.75"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "34_mixed_layer_scan",
+      "file": "extended/34_mixed_layer_scan.pdf",
+      "medium": "scan",
+      "layout": "mixed_layer",
+      "tables": [
+        [
+          [
+            "Code",
+            "Description",
+            "Total"
+          ],
+          [
+            "34001",
+            "Office supplies",
+            "630.25"
+          ],
+          [
+            "34002",
+            "Service",
+            "-633.50"
+          ],
+          [
+            "34003",
+            "Service",
+            "636.75"
+          ]
+        ]
+      ]
+    }
+  ]
+}
