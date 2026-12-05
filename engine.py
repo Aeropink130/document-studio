@@ -14,6 +14,19 @@ class Word:
     bottom: float
     confidence: float|None = None
 
+def is_correspondence_block(rows):
+    """Distinguish a two-role, unruled address block from a data table.
+
+    Only suppress explicit complementary correspondence roles, not arbitrary
+    short text tables or grids. Never change the source text.
+    """
+    if len(rows)!=2 or any(len(row)!=2 for row in rows):return False
+    senders={'sender','remitente','expedidor','consignor','shipper','expéditeur'}
+    recipients={'recipient','destinatario','consignee','addressee','destinataire'}
+    labels=[' '.join(row[0].casefold().strip().rstrip(':').split()) for row in rows]
+    return ((labels[0] in senders and labels[1] in recipients) or
+            (labels[0] in recipients and labels[1] in senders))
+
 def infer(words):
     if not words:return []
     if len(words)>20000:raise ValueError("Research word limit exceeded")
@@ -112,6 +125,7 @@ def infer(words):
                 first_line=start-1;flags.append('partial_header_candidate')
 
         short_ok=(len(data)==2 and all(all(row) for row in data) and min(b[0]-a[1] for a,b in zip(anchors,anchors[1:]))>=h*4)
+        if short_ok and is_correspondence_block(data):continue
         if (len(data)>=3 or short_ok) and sum(bool(c) for row in data for c in row)>=len(data)*len(anchors)*.65:
             if short_ok:flags.append('short_table_candidate')
             candidates.append((first_line,stop,data,evidence,len(data)*len(anchors),flags))
