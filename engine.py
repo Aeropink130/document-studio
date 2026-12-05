@@ -32,35 +32,93 @@ def infer(words):
             if segments and w.x-segments[-1][-1].right<=h*1.15:segments[-1].append(w)
             else:segments.append([w])
         separated.append((y,segments))
+    def map_row(segments,anchors):
+        cells=['']*len(anchors);meta=[None]*len(anchors);used=set()
+        for seg in segments:
+            options=sorted((min(abs(seg[0].x-l),abs(seg[-1].right-r)),i)
+                           for i,(l,r) in enumerate(anchors)
+                           if not used or i>max(used))
+            if not options or options[0][0]>h*.85:return None
+            if len(options)>1 and options[1][0]-options[0][0]<h*.25:return None
+            idx=options[0][1]
+            used.add(idx);cells[idx]=' '.join(w.text for w in seg)
+            conf=[w.confidence for w in seg if w.confidence is not None]
+            meta[idx]={'bbox':[min(w.x for w in seg),min(w.y for w in seg),
+                               max(w.right for w in seg),max(w.bottom for w in seg)],
+                       'ocr_min_word_confidence':min(conf) if conf else None}
+        return cells,meta,used
+
+    def merge_evidence(first,second):
+        a,b=first['bbox'],second['bbox']
+        conf=[v for v in (first['ocr_min_word_confidence'],
+                          second['ocr_min_word_confidence']) if v is not None]
+        return {'bbox':[min(a[0],b[0]),min(a[1],b[1]),max(a[2],b[2]),max(a[3],b[3])],
+                'ocr_min_word_confidence':min(conf) if conf else None}
+
+    def numeric_evidence(value):
+        # A weak structural cue, never a correction or numeric coercion.
+        return any(c.isdecimal() for c in value)
+
     candidates=[]
     for start,(y,segments) in enumerate(separated):
         if len(segments)<2:continue
         anchors=[(s[0].x,s[-1].right) for s in segments]
         if min(b[0]-a[0] for a,b in zip(anchors,anchors[1:]))<h*2:continue
-        data=[];evidence=[];prev=None
-        for ry,ss in separated[start:]:
+        data=[];evidence=[];prev=None;stop=start;flags=[];last_was_continuation=False
+        for line_idx in range(start,len(separated)):
+            ry,ss=separated[line_idx]
             if prev is not None and ry-prev>h*5:break
-            cells=['']*len(anchors);meta=[None]*len(anchors);used=set();ok=True
-            for seg in ss:
-                def distance(i):
-                    l,r=anchors[i]
-                    return min(abs(seg[0].x-l),abs(seg[-1].right-r))
-                options=sorted((distance(i),i) for i in range(len(anchors)) if i not in used and (not used or i>max(used)))
-                if not options or options[0][0]>h*.85:ok=False;break
-                if len(options)>1 and options[1][0]-options[0][0]<h*.25:ok=False;break
-                idx=options[0][1]
-                used.add(idx);cells[idx]=' '.join(w.text for w in seg)
-                conf=[w.confidence for w in seg if w.confidence is not None]
-                meta[idx]={'bbox':[min(w.x for w in seg),min(w.y for w in seg),max(w.right for w in seg),max(w.bottom for w in seg)],'ocr_min_word_confidence':min(conf) if conf else None}
-            if not ok or len(used)<2:break
-            data.append(cells);evidence.append(meta);prev=ry
+            mapped=map_row(ss,anchors)
+            if mapped is None:break
+            cells,meta,used=mapped
+            if len(used)<2:
+                # A single inner-column fragment may continue the previous logical
+                # row. Require a close baseline and a following aligned body row.
+                if (len(anchors)<3 or len(used)!=1 or not data or
+                    last_was_continuation or prev is None or ry-prev>h*1.8 or
+                    line_idx+1>=len(separated)):break
+                col=next(iter(used));last=len(anchors)-1
+                next_y,next_segments=separated[line_idx+1]
+                after=map_row(next_segments,anchors)
+                if (col in (0,last) or not all(data[-1][i] for i in (0,col,last)) or
+                    after is None or not {0,last}<=after[2] or
+                    not (0<next_y-ry<=h*5) or
+                    not any(numeric_evidence(data[-1][i]) and
+                            numeric_evidence(after[0][i]) for i in (0,last)) or
+                    numeric_evidence(cells[col])):break
+                data[-1][col]+=' '+cells[col]
+                evidence[-1][col]=merge_evidence(evidence[-1][col],meta[col])
+                if 'multiline_cell_candidate' not in flags:flags.append('multiline_cell_candidate')
+                prev=ry;stop=line_idx+1;last_was_continuation=True
+                continue
+            data.append(cells);evidence.append(meta);prev=ry;stop=line_idx+1
+            last_was_continuation=False
+
+        # Infer missing internal header cells from an immediately preceding
+        # aligned text line, only with a stable multi-row numeric/text body.
+        # This preserves the anchor cell; it does not invent a colspan.
+        first_line=start
+        if start>0 and len(anchors)>=3 and len(data)>=3:
+            hy,hs=separated[start-1]
+            header=map_row(hs,anchors)
+            last=len(anchors)-1
+            if (header is not None and 0<y-hy<=h*4 and
+                len(header[2])==len(anchors)-1 and {0,last}<=header[2] and
+                all(not numeric_evidence(v) for v in header[0]) and
+                all(all(row) for row in data[:3]) and
+                all(numeric_evidence(row[0]) and numeric_evidence(row[last])
+                    for row in data[:3])):
+                data.insert(0,header[0]);evidence.insert(0,header[1])
+                first_line=start-1;flags.append('partial_header_candidate')
+
         short_ok=(len(data)==2 and all(all(row) for row in data) and min(b[0]-a[1] for a,b in zip(anchors,anchors[1:]))>=h*4)
         if (len(data)>=3 or short_ok) and sum(bool(c) for row in data for c in row)>=len(data)*len(anchors)*.65:
-            candidates.append((start,start+len(data),data,evidence,len(data)*len(anchors)))
+            if short_ok:flags.append('short_table_candidate')
+            candidates.append((first_line,stop,data,evidence,len(data)*len(anchors),flags))
     accepted=[]
-    for c in sorted(candidates,key=lambda c:(-c[-1],c[0])):
+    for c in sorted(candidates,key=lambda c:(-c[4],c[0])):
         if not any(c[0]<a[1] and a[0]<c[1] for a in accepted):accepted.append(c)
-    return [{'rows':c[2],'evidence':c[3],'method':'aligned_words','review_required':True,'flags':['short_table_candidate'] if len(c[2])==2 else []} for c in sorted(accepted,key=lambda c:c[0])]
+    return [{'rows':c[2],'evidence':c[3],'method':'aligned_words','review_required':True,'flags':c[5]} for c in sorted(accepted,key=lambda c:c[0])]
 
 def ocr_words(page,lang,rotation=0):
     import cv2,numpy as np,pytesseract
