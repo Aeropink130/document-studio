@@ -56,4 +56,19 @@ class Core06Tests(unittest.TestCase):
         self.assertEqual(t['rows'][0],['001','Book','3'])
         self.assertNotIn('partial_header_candidate',t['flags'])
 
+class CorrespondenceTests(unittest.TestCase):
+    def test_unruled_correspondence_roles(self):
+        for a,b in [('Sender:','Recipient:'),('Destinatario','Remitente'),
+                    ('Consignor','Consignee')]:
+            w=line(20,[a,'North Company'])+line(44,[b,'South Company'])
+            self.assertEqual(infer(w),[])
+
+    def test_real_short_text_table_retained(self):
+        w=line(20,['Color','Material'])+line(44,['Green','Cotton'])
+        self.assertEqual(infer(w)[0]['rows'],[['Color','Material'],['Green','Cotton']])
+
+    def test_larger_table_with_role_labels_retained(self):
+        w=line(20,['Sender','Recipient'])+line(44,['North','South'])+line(68,['East','West'])
+        self.assertEqual(len(infer(w)[0]['rows']),3)
+
 if __name__=='__main__':unittest.main()
