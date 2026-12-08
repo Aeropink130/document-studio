@@ -1,0 +1,34 @@
+name: Core 0.7 regression benchmark
+on:
+  push:
+    branches: [experiment/core-07]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: core07-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --no-cache-dir -r requirements.txt psutil==7.2.2
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-spa
+      - run: python -m unittest discover -v
+      - run: python cloud_run.py core --full
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: core07-results
+          path: |
+            cloud-output/
+            resultados/
+          if-no-files-found: warn
+          retention-days: 7
