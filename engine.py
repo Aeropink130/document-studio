@@ -199,14 +199,37 @@ def extract(path,lang='eng+spa',max_pages=20):
         for idx,p in enumerate(doc.pages):
             raw=p.extract_words()
             if raw:
+                from core07 import suspicious, recover_grids
                 found=[]; accepted_boxes=[]
-                for tab in p.find_tables():
+                grids=p.find_tables()
+                recovered={}
+                damaged=any(suspicious(w['text']) for w in raw)
+                if damaged:
+                    try:
+                        pdf=pdfium.PdfDocument(str(path))
+                        try:
+                            page=pdf[idx]
+                            try:recovered=recover_grids(p,page,grids)
+                            finally:page.close()
+                        finally:pdf.close()
+                    except Exception:
+                        # Recovery is optional; preserve the baseline result and
+                        # expose the failure rather than losing the page.
+                        warnings.append(f'Page {idx+1}: PDFium recovery failed; review original.')
+                for tab in grids:
+                    if tuple(tab.bbox) in recovered:
+                        table,box=recovered[tuple(tab.bbox)]
+                        accepted_boxes.append(box)
+                        found.append(table)
+                        continue
                     rows=tab.extract()
                     if len(rows)<2 or min(map(len,rows))<2:continue
                     accepted_boxes.append(tab.bbox)
                     found.append({'rows':[[v if v is not None else '' for v in r] for r in rows], 'evidence':[[{'bbox':list(b),'ocr_min_word_confidence':None} if b else None for b in row.cells] for row in tab.rows], 'method':'pdf_grid','review_required':True})
                 remaining=[w for w in raw if not any(b[0]<=((w['x0']+w['x1'])/2)<=b[2] and b[1]<=((w['top']+w['bottom'])/2)<=b[3] for b in accepted_boxes)]
                 found.extend(infer([Word(w['text'],w['x0'],w['top'],w['x1'],w['bottom']) for w in remaining]))
+                if damaged and (not recovered or any(suspicious(v) for t in found for row in t['rows'] for v in row)):
+                    warnings.append(f'Page {idx+1}: unresolved digital text encoding; review original.')
                 # Preserve digital text when page rotation leaves vertical word geometry.
                 if not found and p.rotation==90 and all(w.get('direction')=='ttb' for w in raw):
                     normalized=[Word(w['text'],w['top'],p.width-w['x1'],w['bottom'],p.width-w['x0']) for w in raw]
@@ -229,7 +252,7 @@ def extract(path,lang='eng+spa',max_pages=20):
     return {'tables':result,'warnings':warnings,'experimental':True,'review_required':True}
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('pdf',type=Path);p.add_argument('--lang',default='eng+spa',choices=['eng','spa','eng+spa']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('pdf',type=Path);p.add_argument('--lang',default='eng+spa',choices=['eng','spa','eng+spa','spa+eng']);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
     if a.pdf.resolve()==a.out.resolve() or a.out.exists():p.error('Output must be a new file')
     data=extract(a.pdf,a.lang)
     with a.out.open('x',encoding='utf8') as f:json.dump(data,f,ensure_ascii=False,indent=2);f.write('\n')
